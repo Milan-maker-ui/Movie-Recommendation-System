@@ -1,7 +1,6 @@
 import pandas as pd
 from src.recommender import MovieRecommender
 
-
 def test_recommender_returns_results():
     movie_matrix = pd.DataFrame(
         {
@@ -21,7 +20,6 @@ def test_recommender_returns_results():
 
     assert result is not None
     assert len(result) <= 2
-
 
 def test_movie_not_found():
     movie_matrix = pd.DataFrame({"Movie A": [5, 4, 5],"Movie B": [4, 5, 4]})
