@@ -1,3 +1,0 @@
-"""
-Movie Recommendation System package.
-"""
